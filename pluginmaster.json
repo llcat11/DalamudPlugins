@@ -207,5 +207,36 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip"
+  },
+  {
+    "Author": "UnknownX, iRobsie, BeSlightly（llcat11 汉化）",
+    "Name": "Dalamud Repo Browser（汉化）",
+    "InternalName": "DalamudRepoBrowserCN",
+    "AssemblyVersion": "4.0.0.0",
+    "Description": "在游戏内浏览并添加第三方 Dalamud 插件仓库，插件目录来自 Aetherfeed（约每 6 小时更新）。\n\n- 浏览仓库与插件，可按语言、API 版本、开源状态、AI 标注筛选\n- 一键添加仓库、安装 / 启用 / 禁用 / 卸载插件\n- 对自定义仓库做健康检查（HTTP 状态、延迟、API 兼容性）\n- 批量清理未使用或失效的自定义仓库\n- 本版本为中文汉化，界面与提示均已翻译；配置与缓存与原版共用\n\n使用 /xlrepos 打开（可选子命令：repos、plugins、myplugins、myrepos、unused、settings）",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/llcat11/DalamudRepoBrowser-cn",
+    "IconUrl": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/icon.png",
+    "Tags": [
+      "repository",
+      "plugins",
+      "browser",
+      "chinese",
+      "ffxiv"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "在游戏内浏览并添加第三方插件仓库",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796909198,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip"
   }
 ]
