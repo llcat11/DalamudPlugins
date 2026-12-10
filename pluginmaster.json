@@ -181,7 +181,7 @@
     "Author": "shdwp, Avaflow, abashby, nebel（llcat11 汉化）",
     "Name": "Party Icons（汉化）",
     "InternalName": "PartyIconsCN",
-    "AssemblyVersion": "1.2.3.5",
+    "AssemblyVersion": "1.2.3.6",
     "Description": "用职业图标、职能位置或名称替换队伍中的玩家显示。\n\n- 显示小职业图标和姓名\n- 显示大职业图标\n- 自动识别并显示团队职能位置\n- 在职业图标旁显示豆芽、花朵等状态图标\n- 支持名牌、小队列表、聊天名字与右键菜单职能分配\n\n本版本为中文汉化，界面与提示均已翻译。\n\n使用 /ppi 打开设置窗口",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/llcat11/xivPartyIcons",
@@ -203,7 +203,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796884061,
+    "LastUpdate": 1796884461,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/PartyIconsCN/latest.zip"
