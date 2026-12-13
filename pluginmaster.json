@@ -238,5 +238,36 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip"
+  },
+  {
+    "Author": "Caraxi (ottercorp CN)",
+    "Name": "Simple Tweaks Plugin",
+    "InternalName": "SimpleTweaksPlugin",
+    "AssemblyVersion": "1.15.0.9",
+    "Description": "一个功能优化合集，由大量可以单独开关的小改动组成，默认全部关闭，尽可能在不改变游戏体验的前提下提升便利性。\n\n- 界面、提示、动作、聊天、任务等各类细节优化\n- 所有功能默认关闭，可在设置中按需开启\n- 内置简体中文翻译，国服客户端会自动使用中文\n\n使用 /tweaks 打开设置窗口",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/ottercorp/SimpleTweaksPlugin",
+    "IconUrl": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/SimpleTweaksPlugin/icon.png",
+    "Tags": [
+      "ui",
+      "tweaks",
+      "qol",
+      "chinese",
+      "ffxiv"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "本来应该很简单的……",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1797160811",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/SimpleTweaksPlugin/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/SimpleTweaksPlugin/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/SimpleTweaksPlugin/latest.zip"
   }
 ]
