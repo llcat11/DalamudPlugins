@@ -212,7 +212,8 @@
     "Author": "UnknownX, iRobsie, BeSlightly（llcat11 汉化）",
     "Name": "Dalamud Repo Browser（汉化）",
     "InternalName": "DalamudRepoBrowserCN",
-    "AssemblyVersion": "4.0.0.0",
+    "AssemblyVersion": "4.0.1.0",
+    "Changelog": "适配橙月（soil）构建的 Dalamud 15.0.4 内部接口：仓库配置改用 RepoList / PluginRepoSettings，修复因找不到 ThirdPartyRepoSettings 而导致的仓库与插件管理不可用。",
     "Description": "在游戏内浏览并添加第三方 Dalamud 插件仓库，插件目录来自 Aetherfeed（约每 6 小时更新）。\n\n- 浏览仓库与插件，可按语言、API 版本、开源状态、AI 标注筛选\n- 一键添加仓库、安装 / 启用 / 禁用 / 卸载插件\n- 对自定义仓库做健康检查（HTTP 状态、延迟、API 兼容性）\n- 批量清理未使用或失效的自定义仓库\n- 本版本为中文汉化，界面与提示均已翻译；配置与缓存与原版共用\n\n使用 /xlrepos 打开（可选子命令：repos、plugins、myplugins、myrepos、unused、settings）",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/llcat11/DalamudRepoBrowser-cn",
@@ -234,7 +235,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796909198,
+    "LastUpdate": 1797687206,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/llcat11/DalamudPlugins/main/plugins/DalamudRepoBrowserCN/latest.zip"
